@@ -1,0 +1,104 @@
+<!--
+  RETIRED: "Where your marketing leaks" self-audit lead magnet.
+  Removed from the live site in the July 2026 repositioning, when "Book a call"
+  became the single path in. Not deployed (the archive/ folder is excluded via
+  .vercelignore). Kept intact so the whole flow can be restored if wanted.
+
+  Three pieces below: the section markup, its CSS, and its JavaScript.
+
+  Note: the PDF itself was deliberately left live at
+  /lead-magnet/where-your-marketing-leaks-x9k4.pdf so that links in already-sent
+  MailerLite emails keep working. The MailerLite form and automation still exist
+  on the MailerLite side; they simply have no signup route from the website now.
+-->
+
+<!-- ============ 1. SECTION MARKUP ============ -->
+
+<section class="audit" id="audit">
+  <div class="wrap audit-grid">
+    <div class="reveal">
+      <p class="kicker">Free self-audit</p>
+      <h2>Where your marketing leaks.</h2>
+      <div class="prose">
+        <p>A 20-minute self-audit for founder-led service businesses. Seven areas, twenty-one questions, a score out of 42 that shows you where the structure is missing. It mirrors the way I look at a business in the first month of a partnership.</p>
+      </div>
+      <form id="auditForm" class="audit-form"
+            action="https://assets.mailerlite.com/jsonp/2492512/forms/192243453612001105/subscribe"
+            method="post" target="_blank">
+        <input type="email" name="fields[email]" required placeholder="Your email"
+               aria-label="Email address" autocomplete="email">
+        <input type="hidden" name="ml-submit" value="1">
+        <input type="hidden" name="anticsrf" value="true">
+        <button class="btn" type="submit">Send me the audit</button>
+      </form>
+      <p class="audit-note">The audit arrives by email, followed by two short notes. Unsubscribe any time.</p>
+      <p class="audit-success" id="auditSuccess" hidden>It&rsquo;s on its way. If it hasn&rsquo;t arrived in a few minutes, check spam, then rescue it.</p>
+    </div>
+    <div class="audit-card reveal">
+      <p class="doc-title">WHERE YOUR<br>MARKETING LEAKS</p>
+      <p class="doc-sub">a 20-minute self-audit</p>
+      <div class="dot"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. CSS ============ -->
+<style>
+  /* ---------- audit ---------- */
+  .audit { background: var(--ivory-deep); border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
+  .audit-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 56px; align-items: center; }
+  @media (max-width: 860px) { .audit-grid { grid-template-columns: 1fr; } }
+  .audit-card {
+    background: var(--ivory); border: 1px solid var(--hairline); border-radius: 3px;
+    padding: 44px 40px; text-align: center;
+  }
+  .audit-card .doc-title {
+    font-family: 'Fraunces', serif; font-weight: 600; font-size: 21px;
+    letter-spacing: 0.12em; line-height: 1.4;
+  }
+  .audit-card .doc-sub {
+    margin-top: 12px; font-family: 'Fraunces', serif; font-style: italic;
+    font-size: 15px; color: var(--moss);
+  }
+  .audit-card .dot { width: 8px; height: 8px; background: var(--wine); border-radius: 50%; margin: 22px auto 0; }
+  .audit-form { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
+  .audit-form input[type="email"] {
+    flex: 1 1 220px; font-family: 'Work Sans', sans-serif; font-size: 15px;
+    color: var(--ink); background: var(--ivory);
+    border: 1px solid rgba(36,28,26,0.25); border-radius: 3px; padding: 13px 14px;
+  }
+  .audit-note { margin-top: 14px; font-size: 12.5px; opacity: 0.65; }
+  .audit-success {
+    margin-top: 18px; font-family: 'Fraunces', serif; font-style: italic;
+    font-size: 17px; color: var(--moss);
+  }
+</style>
+
+<!-- ============ 3. JAVASCRIPT ============ -->
+<script>
+  // Audit email capture: posts to MailerLite from our own form so the design
+  // stays on brand. If the request can't be sent, fall back to the normal
+  // form submission, which lands on MailerLite's hosted confirmation page.
+  var auditForm = document.getElementById("auditForm");
+  auditForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!auditForm.reportValidity()) return;
+    fetch(auditForm.action, { method: "POST", body: new FormData(auditForm), mode: "no-cors" })
+      .then(function () {
+        auditForm.hidden = true;
+        document.querySelector(".audit-note").hidden = true;
+        document.getElementById("auditSuccess").hidden = false;
+      })
+      .catch(function () { auditForm.submit(); });
+  });
+</script>
+
+<!-- ============ 4. ALSO REMOVED ============ -->
+<!--
+  link.html carried a row pointing at the audit:
+
+    <a href="/#audit" class="link-row">
+      <span>Where your marketing leaks<span class="link-tag">free audit</span></span>
+      <span class="arrow" aria-hidden="true">&rarr;</span>
+    </a>
+-->
