@@ -638,15 +638,15 @@
     <div class="wrap">
       <div class="insta-head">
         <p class="kicker" style="margin-bottom:0;">From Instagram</p>
-        <a class="text-link" href="https://www.instagram.com/hannah.verdant" target="_blank" rel="noopener noreferrer" style="font-size:14px;">@hannah.verdant</a>
+        <a class="text-link" href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer" style="font-size:14px;">@hannahverdant</a>
       </div>
       <div class="insta-grid reveal" id="instaGrid">
         <!-- Placeholder tiles: replace with a live feed widget (e.g. Behold or LightWidget)
              before launch, or keep as brand tiles linking to the profile. -->
-        <a class="insta-tile t-moss" href="https://www.instagram.com/hannah.verdant" target="_blank" rel="noopener noreferrer"><span>what I’ve noticed&hellip;</span></a>
-        <a class="insta-tile t-ivory" href="https://www.instagram.com/hannah.verdant" target="_blank" rel="noopener noreferrer"><span>behind the business</span></a>
-        <a class="insta-tile t-blue" href="https://www.instagram.com/hannah.verdant" target="_blank" rel="noopener noreferrer"><span>a considered life</span></a>
-        <a class="insta-tile t-moss" href="https://www.instagram.com/hannah.verdant" target="_blank" rel="noopener noreferrer"><span>marketing philosophy</span></a>
+        <a class="insta-tile t-moss" href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer"><span>what I’ve noticed&hellip;</span></a>
+        <a class="insta-tile t-ivory" href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer"><span>behind the business</span></a>
+        <a class="insta-tile t-blue" href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer"><span>a considered life</span></a>
+        <a class="insta-tile t-moss" href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer"><span>marketing philosophy</span></a>
       </div>
     </div>
   </section>
@@ -661,7 +661,7 @@
         <span class="ital">verdant</span>
       </a>
       <div class="foot-links">
-        <a href="https://www.instagram.com/hannah.verdant" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://www.linkedin.com/in/hannah-verdant-553a20406" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="mailto:hello@hannahverdant.co">hello@hannahverdant.co</a>
       </div>
@@ -774,9 +774,13 @@
         posts.forEach(function (post, i) {
           var tile = tiles[i];
           if (!tile) return;
-          var src = post.mediaType === "VIDEO"
-            ? (post.thumbnailUrl || "")
-            : ((post.sizes && post.sizes.medium && post.sizes.medium.mediaUrl) || post.mediaUrl || "");
+          // Prefer Behold's own hosted image for every post type. Instagram's
+          // raw CDN links are time-signed and expire, which would blank the
+          // tile out later; Behold's stay valid.
+          var hosted = post.sizes && post.sizes.medium && post.sizes.medium.mediaUrl;
+          var src = hosted
+            || (post.mediaType === "VIDEO" ? post.thumbnailUrl : post.mediaUrl)
+            || "";
           if (!src) return;
           var img = document.createElement("img");
           img.src = src;
