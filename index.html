@@ -597,18 +597,26 @@
         <form id="qualifyForm" novalidate>
           <p class="step-label">A few questions first, so the call starts useful</p>
           <div class="field">
-            <label for="q1">Roughly where is the business today?</label>
+            <label for="q1">Which best describes the business today?</label>
             <select id="q1" name="q1" required>
-              <option value="" selected disabled>Choose a revenue band</option>
-              <option>Under £250k</option>
-              <option>£250k–£1m</option>
-              <option>£1m–£2m</option>
-              <option>Over £2m</option>
+              <option value="" selected disabled>Choose the closest fit</option>
+              <option>Just me</option>
+              <option>Me + a small freelance/contractor team</option>
+              <option>2–5 employees</option>
+              <option>6–15 employees</option>
+              <option>15+ employees</option>
             </select>
           </div>
           <div class="field">
-            <label for="q2">How many people work in the business?</label>
-            <input id="q2" name="q2" type="text" inputmode="numeric" autocomplete="off" required>
+            <label for="q2">How is marketing currently handled?</label>
+            <select id="q2" name="q2" required>
+              <option value="" selected disabled>Choose the closest fit</option>
+              <option>Mostly by me</option>
+              <option>Shared between a few people</option>
+              <option>A freelancer or agency helps</option>
+              <option>We have someone in-house</option>
+              <option>It varies / there isn&rsquo;t really a system</option>
+            </select>
           </div>
           <div class="field">
             <label for="q3">What prompted you to book this call now?</label>
