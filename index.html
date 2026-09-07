@@ -378,9 +378,13 @@
   <!-- Marquee -->
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track" id="marqueeTrack">
-      <span>We decide what matters. Then I build it.</span><span class="dotsep">·</span>
-      <span>Calm, considered marketing.</span><span class="dotsep">·</span>
-      <span>Strategy and delivery, one person.</span><span class="dotsep">·</span>
+      <span>Content + social</span><span class="dotsep">·</span>
+      <span>LinkedIn</span><span class="dotsep">·</span>
+      <span>Email marketing</span><span class="dotsep">·</span>
+      <span>Website updates</span><span class="dotsep">·</span>
+      <span>Launch support</span><span class="dotsep">·</span>
+      <span>Marketing systems</span><span class="dotsep">·</span>
+      <span>Founder support</span><span class="dotsep">·</span>
     </div>
   </div>
 
@@ -684,8 +688,14 @@
   // Current year
   document.getElementById("year").textContent = new Date().getFullYear();
 
-  // Duplicate marquee content so the loop is seamless
+  // Duplicate marquee content so the loop is seamless. The animation travels
+  // -50%, so one pass has to be at least as wide as the viewport or the reset
+  // exposes bare background at the right edge on wide screens.
   var track = document.getElementById("marqueeTrack");
+  var marqueeBase = track.innerHTML;
+  while (track.getBoundingClientRect().width < window.innerWidth) {
+    track.innerHTML += marqueeBase;
+  }
   track.innerHTML += track.innerHTML;
 
   // Scroll reveals
