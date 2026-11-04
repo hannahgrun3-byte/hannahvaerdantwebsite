@@ -302,6 +302,18 @@
     border: 1px solid rgba(36,28,26,0.25); border-radius: 3px; padding: 12px 14px;
   }
   .field textarea { min-height: 84px; resize: vertical; }
+  .field fieldset { border: 0; margin: 0; padding: 0; }
+  .field legend { display: block; font-weight: 500; font-size: 15px; margin-bottom: 10px; padding: 0; }
+  .check-list { display: grid; gap: 11px; }
+  .check-list label {
+    display: flex; align-items: flex-start; gap: 11px; cursor: pointer;
+    font-weight: 400; font-size: 15px; line-height: 1.45; margin-bottom: 0;
+  }
+  .field .check-list input[type="checkbox"] {
+    width: 17px; height: 17px; flex: 0 0 17px; margin-top: 2px;
+    padding: 0; accent-color: var(--wine);
+  }
+  .field-note { margin-top: 8px; font-size: 13px; opacity: 0.62; }
   .book-actions { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; margin-top: 30px; }
   .book-skip { font-size: 14px; opacity: 0.75; }
   #calendly-embed { min-height: 0; transition: min-height 0.3s ease; }
@@ -677,8 +689,30 @@
             </select>
           </div>
           <div class="field">
-            <label for="q3">What prompted you to book this call now?</label>
-            <textarea id="q3" name="q3" required></textarea>
+            <label for="q3">How do you use AI at the moment?</label>
+            <select id="q3" name="q3" required>
+              <option value="" selected disabled>Choose the closest fit</option>
+              <option>Not at all yet</option>
+              <option>Dabbling, with ChatGPT or similar</option>
+              <option>Using it regularly for a few things</option>
+              <option>Using it a lot</option>
+            </select>
+          </div>
+          <div class="field">
+            <fieldset>
+              <legend>Where would you most like help?</legend>
+              <div class="check-list">
+                <label><input type="checkbox" name="help" value="Marketing and content"><span>Marketing and content</span></label>
+                <label><input type="checkbox" name="help" value="Systems and admin"><span>Systems and admin</span></label>
+                <label><input type="checkbox" name="help" value="AI workflows and automation"><span>AI workflows and automation</span></label>
+                <label><input type="checkbox" name="help" value="Not sure yet, that&rsquo;s partly why I&rsquo;m booking"><span>Not sure yet, that&rsquo;s partly why I&rsquo;m booking</span></label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="field">
+            <label for="q5">Anything you&rsquo;d like me to know before we talk?</label>
+            <textarea id="q5" name="q5"></textarea>
+            <p class="field-note">Optional.</p>
           </div>
           <div class="book-actions">
             <button class="btn" type="submit">Choose a time</button>
@@ -819,7 +853,10 @@
     openCalendly({
       a1: form.q1.value,
       a2: form.q2.value.slice(0, 200),
-      a3: form.q3.value.slice(0, 800)
+      a3: form.q3.value,
+      a4: [].slice.call(form.querySelectorAll('input[name="help"]:checked'))
+             .map(function (c) { return c.value; }).join("; "),
+      a5: form.q5.value.slice(0, 800)
     });
   });
 
