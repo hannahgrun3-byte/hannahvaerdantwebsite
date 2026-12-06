@@ -1,905 +1,138 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en-GB" data-accent="blue" data-deep="wine">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Hannah Verdant | Marketing, systems and founder support</title>
-<meta name="description" content="Marketing, systems and founder support for growing businesses. Content, email, websites, launches, AI workflows and the organisation that keeps everything moving.">
-<link rel="canonical" href="https://hannahverdant.co/">
-<meta property="og:title" content="Hannah Verdant | Marketing, systems and founder support">
-<meta property="og:description" content="Marketing, systems and founder support for growing businesses. Content, email, websites, launches, AI workflows and the organisation that keeps everything moving.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://hannahverdant.co/">
-<meta property="og:image" content="https://hannahverdant.co/images/share-card.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Hannah Verdant, marketing, systems and founder support">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F2EEE1'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23591826'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --ivory: #F2EEE1;
-    --ivory-deep: #EAE5D4;
-    --moss: #5C5A2E;
-    --moss-deep: #4E4C26;
-    --blue: #A8BDB8;
-    --wine: #591826;
-    --ink: #241C1A;
-    --hairline: rgba(36,28,26,0.12);
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    background: var(--ivory);
-    color: var(--ink);
-    font-family: 'Work Sans', sans-serif;
-    font-size: 16.5px;
-    line-height: 1.75;
-    -webkit-font-smoothing: antialiased;
-  }
-  h1, h2, h3 { font-family: 'Fraunces', serif; font-weight: 500; line-height: 1.15; }
-  a { color: inherit; }
-  img { max-width: 100%; display: block; }
-  .wrap { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
-  .narrow { max-width: 640px; }
-  section { padding: 96px 0; scroll-margin-top: 72px; }
-  @media (max-width: 700px) { section { padding: 64px 0; } body { font-size: 15.5px; } }
-
-  .skip {
-    position: absolute; left: -9999px; top: 0;
-    background: var(--wine); color: var(--ivory); padding: 12px 20px; z-index: 100;
-  }
-  .skip:focus { left: 0; }
-
-  /* ---------- header ---------- */
-  header {
-    position: sticky; top: 0; z-index: 50;
-    background: rgba(242,238,225,0.94);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--hairline);
-  }
-  .nav {
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 14px 24px; max-width: 1060px; margin: 0 auto;
-  }
-  .logotype { text-decoration: none; line-height: 1; }
-  .logotype .caps {
-    font-family: 'Fraunces', serif; font-weight: 500;
-    font-size: 15px; letter-spacing: 0.22em; display: block;
-  }
-  .logotype .ital {
-    font-family: 'Fraunces', serif; font-style: italic; font-weight: 400;
-    font-size: 16px; color: var(--moss); display: block; margin-top: 1px;
-  }
-  .nav-links { display: flex; align-items: center; gap: 28px; }
-  .nav-links a:not(.btn) {
-    text-decoration: none; font-size: 14px; font-weight: 500; opacity: 0.85;
-  }
-  .nav-links a:not(.btn):hover { opacity: 1; }
-  @media (max-width: 700px) { .nav-links a:not(.btn) { display: none; } }
-
-  .btn {
-    display: inline-block;
-    background: var(--wine); color: var(--ivory);
-    font-family: 'Work Sans', sans-serif; font-weight: 600; font-size: 15px;
-    letter-spacing: 0.02em; text-decoration: none;
-    padding: 14px 28px; border-radius: 3px; border: none; cursor: pointer;
-    transition: background 0.25s ease;
-  }
-  .btn:hover { background: #6d2231; }
-  .btn.small { padding: 10px 18px; font-size: 13.5px; }
-  .btn:focus-visible, a:focus-visible, button:focus-visible, select:focus-visible,
-  input:focus-visible, textarea:focus-visible {
-    outline: 2px solid var(--wine); outline-offset: 3px;
-  }
-  .text-link {
-    font-weight: 500; text-decoration: underline;
-    text-decoration-thickness: 1px; text-underline-offset: 4px;
-  }
-
-  /* ---------- hero ---------- */
-  .hero { padding: 110px 0 90px; }
-  .hero-grid {
-    display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 56px; align-items: center;
-  }
-  @media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; } }
-  .hero h1 {
-    font-size: clamp(38px, 5.2vw, 58px);
-    letter-spacing: -0.01em;
-    color: var(--wine);
-  }
-  .hero p.lede { margin-top: 26px; font-size: 18px; max-width: 480px; }
-  @media (max-width: 700px) { .hero p.lede { font-size: 16px; } }
-  .hero-cta { margin-top: 36px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
-
-  /* ---------- photo placeholders ---------- */
-  .photo {
-    background: repeating-linear-gradient(135deg, var(--moss), var(--moss) 10px, #545230 10px, #545230 20px);
-    display: flex; align-items: center; justify-content: center; text-align: center;
-    border-radius: 3px;
-  }
-  .photo span {
-    font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
-    color: var(--ivory); opacity: 0.85; padding: 10px 16px;
-    border: 1px solid rgba(242,238,225,0.5);
-  }
-  .photo.blue { background: repeating-linear-gradient(135deg, var(--blue), var(--blue) 10px, #93a7a2 10px, #93a7a2 20px); }
-  .photo.blue span { color: var(--ink); border-color: rgba(36,28,26,0.35); }
-  .photo.portrait { aspect-ratio: 4 / 5; }
-  .photo.wide { aspect-ratio: 16 / 7; }
-  .photo.square { aspect-ratio: 1; }
-  img.photo { object-fit: cover; width: 100%; display: block; }
-  .about-photos img.photo.square { object-position: 32% 42%; }
-
-  /* ---------- marquee ---------- */
-  .marquee {
-    background: var(--moss); color: var(--ivory);
-    overflow: hidden; padding: 18px 0; white-space: nowrap;
-  }
-  .marquee-track {
-    display: inline-block;
-    animation: marquee 42s linear infinite;
-  }
-  .marquee:hover .marquee-track { animation-play-state: paused; }
-  .marquee span {
-    font-family: 'Fraunces', serif; font-style: italic; font-size: 17px;
-    padding: 0 14px;
-  }
-  .marquee .dotsep { font-style: normal; opacity: 0.55; }
-  @keyframes marquee {
-    from { transform: translateX(0); }
-    to { transform: translateX(-50%); }
-  }
-
-  /* ---------- section headings ---------- */
-  .kicker {
-    font-size: 12.5px; font-weight: 600; letter-spacing: 0.16em;
-    text-transform: uppercase; color: var(--moss); margin-bottom: 18px;
-  }
-  .kicker::before {
-    content: ""; display: inline-block; width: 7px; height: 7px;
-    border-radius: 50%; background: var(--wine); margin-right: 10px;
-    vertical-align: 1px;
-  }
-  h2 { font-size: clamp(28px, 3.6vw, 40px); margin-bottom: 28px; }
-  .prose p + p { margin-top: 18px; }
-  .prose { max-width: 640px; }
-
-  /* ---------- problem ---------- */
-  .problem-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
-  @media (max-width: 860px) { .problem-grid { grid-template-columns: 1fr; gap: 40px; } }
-  .pull {
-    font-family: 'Fraunces', serif; font-style: italic; font-size: 24px;
-    line-height: 1.45; color: var(--moss);
-    border-top: 1px solid var(--hairline); padding-top: 28px; margin-top: 8px;
-  }
-
-  /* ---------- how i help ---------- */
-  .how { border-top: 1px solid var(--hairline); }
-  .how-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 64px; align-items: start; }
-  @media (max-width: 860px) { .how-grid { grid-template-columns: 1fr; gap: 40px; } }
-
-  /* ---------- client words ---------- */
-  .words { background: var(--blue); }
-  .words h2, .words .kicker { color: var(--ink); }
-  .words .kicker::before { background: var(--wine); }
-  .carousel {
-    display: flex; gap: 20px; overflow-x: auto;
-    scroll-snap-type: x mandatory; padding-bottom: 8px;
-    scrollbar-width: none;
-  }
-  .carousel::-webkit-scrollbar { display: none; }
-  .quote-card {
-    flex: 0 0 min(420px, 82%); scroll-snap-align: start;
-    background: var(--ivory); border-radius: 3px; padding: 30px 32px 36px;
-  }
-  .quote-card::before {
-    content: "\201C";
-    display: block;
-    font-family: 'Fraunces', serif;
-    font-size: 58px; line-height: 0.9; height: 0.55em;
-    color: var(--moss);
-    margin-bottom: 14px;
-  }
-  .quote-card blockquote {
-    font-family: 'Fraunces', serif; font-size: 20px; line-height: 1.5;
-  }
-  .quote-card cite {
-    display: block; margin-top: 18px; font-family: 'Work Sans', sans-serif;
-    font-style: normal; font-size: 12.5px; letter-spacing: 0.1em;
-    text-transform: uppercase; opacity: 0.6;
-  }
-  .carousel-nav { margin-top: 24px; display: flex; gap: 10px; }
-  .carousel-nav button {
-    width: 42px; height: 42px; border-radius: 50%;
-    border: 1px solid var(--ink); background: transparent; color: var(--ink);
-    font-size: 17px; cursor: pointer; transition: all 0.2s ease;
-  }
-  .carousel-nav button:hover { background: var(--ink); color: var(--ivory); }
-  .words-closing {
-    margin-top: 36px; font-family: 'Fraunces', serif; font-style: italic;
-    font-size: 21px; color: var(--ink);
-  }
-
-  /* ---------- smaller ways ---------- */
-  .smaller-ways h2 { font-size: clamp(21px, 2.6vw, 27px); margin-bottom: 14px; }
-  .smaller-ways .prose { margin-bottom: 34px; }
-  .smaller-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
-  @media (max-width: 860px) { .smaller-grid { grid-template-columns: 1fr; } }
-  .smaller-card { background: var(--ivory-deep); border-radius: 3px; padding: 26px 28px; }
-  .smaller-card h3 { font-size: 18px; }
-  .smaller-card .price {
-    margin-top: 8px; font-size: 12.5px; font-weight: 600;
-    letter-spacing: 0.07em; text-transform: uppercase; color: var(--moss);
-  }
-  .smaller-card p { margin-top: 12px; font-size: 14.5px; line-height: 1.65; }
-  .smaller-card .card-close {
-    margin-top: 18px; font-family: 'Fraunces', serif; font-style: italic;
-    font-size: 15px; line-height: 1.5; color: var(--moss);
-  }
-  .smaller-close {
-    margin-top: 32px; font-family: 'Fraunces', serif; font-style: italic;
-    font-size: 16px; color: var(--moss); max-width: 640px;
-  }
-
-  /* ---------- case studies ---------- */
-  .cases .prose { max-width: 640px; }
-  .case-lead { font-size: clamp(25px, 3.2vw, 34px); line-height: 1.2; max-width: 780px; margin-bottom: 0; }
-  .case { margin-top: 34px; display: grid; grid-template-columns: 0.72fr 1.28fr; gap: 52px; align-items: start; }
-  @media (max-width: 860px) { .case { grid-template-columns: 1fr; gap: 28px; } }
-  .case-portrait { width: 100%; max-width: 320px; aspect-ratio: 4/5; object-fit: cover; object-position: 50% 15%; border-radius: 3px; display: block; }
-  .case-name { font-family: 'Fraunces', serif; font-size: 20px; color: var(--ink); margin-top: 16px; }
-  .case-sub { font-family: 'Fraunces', serif; font-style: italic; font-size: 15px; color: var(--moss); margin-top: 3px; }
-  .case-placeholder {
-    margin-top: 46px; padding: 28px 30px; border: 1px dashed rgba(36,28,26,0.35);
-    border-radius: 3px; background: rgba(36,28,26,0.02);
-  }
-  .case-placeholder .ph-tag {
-    font-size: 11.5px; font-weight: 600; letter-spacing: 0.1em;
-    text-transform: uppercase; color: var(--wine);
-  }
-  .case-placeholder h3 { margin-top: 10px; font-size: 20px; }
-  .case-placeholder ul { margin: 14px 0 0 18px; font-size: 14.5px; line-height: 1.8; }
-  .case-intro { font-size: 16px; line-height: 1.7; }
-  .case-intro p + p { margin-top: 14px; }
-  .timeline { margin-top: 28px; border-top: 1px solid var(--hairline); }
-  .month { display: grid; grid-template-columns: 96px 1fr; gap: 20px; padding: 15px 0; border-bottom: 1px solid var(--hairline); }
-  @media (max-width: 520px) { .month { grid-template-columns: 1fr; gap: 4px; } }
-  .month .m { font-family: 'Fraunces', serif; font-style: italic; font-size: 15px; color: var(--moss); }
-  .month .w { font-size: 15px; line-height: 1.55; }
-  .case-quote { grid-column: 1 / -1; margin-top: 44px; padding-left: 26px; border-left: 3px solid var(--blue); max-width: 900px; }
-  .case-quote blockquote { font-family: 'Fraunces', serif; font-size: clamp(20px, 2.3vw, 24px); line-height: 1.5; }
-  .case-quote cite { display: block; margin-top: 16px; font-family: 'Work Sans', sans-serif; font-style: normal; font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.6; }
-
-  /* ---------- about ---------- */
-  .about { border-top: 1px solid var(--hairline); }
-  .about-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 64px; align-items: start; }
-  @media (max-width: 860px) { .about-grid { grid-template-columns: 1fr; gap: 40px; } }
-  .about-photos { display: grid; gap: 16px; }
-  .about-photos .photo.square { max-width: 62%; justify-self: end; margin-top: -40px; margin-right: -20px; }
-  @media (max-width: 860px) { .about-photos .photo.square { margin: -40px 0 0; } }
-
-  /* ---------- booking ---------- */
-  .book .lede { font-size: 18px; max-width: 620px; }
-  .book-panel {
-    margin-top: 48px; border: 1px solid var(--hairline); border-radius: 3px;
-    background: rgba(255,255,255,0.35); padding: 44px 40px; max-width: 720px;
-  }
-  @media (max-width: 700px) { .book-panel { padding: 30px 22px; } }
-  .book-panel .step-label {
-    font-size: 12.5px; font-weight: 600; letter-spacing: 0.14em;
-    text-transform: uppercase; color: var(--moss); margin-bottom: 24px;
-  }
-  .field { margin-bottom: 22px; }
-  .field label { display: block; font-weight: 500; font-size: 15px; margin-bottom: 8px; }
-  .field select, .field input, .field textarea {
-    width: 100%; font-family: 'Work Sans', sans-serif; font-size: 15px;
-    color: var(--ink); background: var(--ivory);
-    border: 1px solid rgba(36,28,26,0.25); border-radius: 3px; padding: 12px 14px;
-  }
-  .field textarea { min-height: 84px; resize: vertical; }
-  .field fieldset { border: 0; margin: 0; padding: 0; }
-  .field legend { display: block; font-weight: 500; font-size: 15px; margin-bottom: 10px; padding: 0; }
-  .check-list { display: grid; gap: 11px; }
-  .check-list label {
-    display: flex; align-items: flex-start; gap: 11px; cursor: pointer;
-    font-weight: 400; font-size: 15px; line-height: 1.45; margin-bottom: 0;
-  }
-  .field .check-list input[type="checkbox"] {
-    width: 17px; height: 17px; flex: 0 0 17px; margin-top: 2px;
-    padding: 0; accent-color: var(--wine);
-  }
-  .field-note { margin-top: 8px; font-size: 13px; opacity: 0.62; }
-  .book-actions { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; margin-top: 30px; }
-  .book-skip { font-size: 14px; opacity: 0.75; }
-  #calendly-embed { min-height: 0; transition: min-height 0.3s ease; }
-  #calendly-embed.open { min-height: 760px; margin-top: 36px; }
-  #calendly-embed iframe { width: 100%; height: 740px; border: 0; }
-  .calendly-fallback { margin-top: 20px; font-size: 14.5px; }
-
-  /* ---------- instagram ---------- */
-  .insta { padding: 72px 0; }
-  .insta-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 8px; }
-  @media (max-width: 700px) { .insta-grid { grid-template-columns: repeat(2, 1fr); } }
-  .insta-tile { aspect-ratio: 1; border-radius: 3px; display: flex; align-items: flex-end; padding: 14px; text-decoration: none; }
-  .insta-tile.t-moss { background: var(--moss); }
-  .insta-tile.t-blue { background: var(--blue); }
-  .insta-tile.t-ivory { background: var(--ivory-deep); border: 1px solid var(--hairline); }
-  .insta-tile span {
-    font-family: 'Fraunces', serif; font-style: italic; font-size: 14px; color: var(--ivory);
-  }
-  .insta-tile.t-blue span, .insta-tile.t-ivory span { color: var(--ink); }
-  .insta-tile { position: relative; overflow: hidden; }
-  /* Photo tiles show the whole post (contain), matted on ivory so nothing is cropped. */
-  .insta-tile.has-photo { background: var(--ivory-deep); border: 1px solid var(--hairline); }
-  .insta-tile img {
-    position: absolute; inset: 8px;
-    object-fit: contain; transition: transform 0.4s ease;
-  }
-  .insta-tile.has-photo:hover img { transform: scale(1.02); }
-  .insta-tile.has-photo span { display: none; }
-  .insta-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
-
-  /* ---------- footer ---------- */
-  footer {
-    background: var(--ink); color: var(--ivory); padding: 56px 0 40px;
-  }
-  .foot-grid { display: flex; justify-content: space-between; align-items: flex-start; gap: 32px; flex-wrap: wrap; }
-  footer .logotype .caps { color: var(--ivory); }
-  footer .logotype .ital { color: var(--blue); }
-  .foot-links { display: flex; gap: 26px; font-size: 14px; }
-  .foot-links a { text-decoration: none; opacity: 0.85; }
-  .foot-links a:hover { opacity: 1; text-decoration: underline; }
-  .foot-line {
-    margin-top: 44px; padding-top: 22px; border-top: 1px solid rgba(242,238,225,0.15);
-    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
-    font-size: 12px; letter-spacing: 0.06em; opacity: 0.55;
-  }
-
-  /* ---------- reveals ---------- */
-  .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s ease, transform 0.7s ease; }
-  .reveal.in { opacity: 1; transform: none; }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .reveal { opacity: 1; transform: none; transition: none; }
-    .marquee-track { animation: none; }
-  }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hannah Verdant | AI setup, systems and content for small businesses</title><meta name="description" content="Teams are getting smaller. If you are not sure where to start with AI, or you have started and want someone on your side, that is what I do. AI Setup and Strategic Right Hand."><meta name="theme-color" content="#2b211d"><link rel="canonical" href="https://hannahverdant.co/"><meta property="og:title" content="Hannah Verdant | AI setup, systems and content for small businesses"><meta property="og:description" content="Teams are getting smaller. If you are not sure where to start with AI, or you have started and want someone on your side, that is what I do. AI Setup and Strategic Right Hand."><meta property="og:type" content="website"><meta property="og:url" content="https://hannahverdant.co/"><meta property="og:image" content="https://hannahverdant.co/images/share-card.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232b211d'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23c9a86a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
+<nav class="nav" id="nav"><a class="logo" href="#top">Hannah <i>Verdant</i></a><div class="links"><a href="setup-day.html">AI Setup</a><a href="right-hand.html">Right Hand</a><a href="content-system.html">Content System</a><a href="#hello">About</a><a class="btn" href="#book">Book a call</a></div></nav>
 
-<a class="skip" href="#main">Skip to content</a>
-
-<header>
-  <nav class="nav" aria-label="Main">
-    <a class="logotype" href="#top" aria-label="Hannah Verdant, home">
-      <span class="caps">HANNAH</span>
-      <span class="ital">verdant</span>
-    </a>
-    <div class="nav-links">
-      <a href="#start">Ways to work together</a>
-      <a href="#how">How I work</a>
-      <a href="#about">About</a>
-      <a class="btn small" href="#book">Book a call</a>
+<header class="hero" id="top">
+  <div class="sky"></div>
+  <canvas id="spark" aria-hidden="true"></canvas>
+  <div class="hgrid">
+    <div>
+      <div class="eyebrow">Hi, I'm Hannah.</div>
+      <h1><span class="ln"><span>The world of work is changing, and</span></span><span class="ln"><span><em>keeping up shouldn't be a full-time job.</em></span></span></h1>
+      <p class="lead">If you're not sure where to start with AI, you're not alone. I'd like to be the person you trust to show you, one step at a time, around how you already work.</p>
+      <div class="ctas"><a class="btn" href="#book">Book a call <span class="ar">→</span></a><a class="ghost" href="#ways">Ways to work together</a></div>
     </div>
-  </nav>
+    <div class="portrait">
+      <svg class="orbit" style="color:var(--gold2)" viewBox="0 0 500 500" aria-hidden="true">
+        <defs><path id="ring" d="M250,250 m-218,0 a218,218 0 1,1 436,0 a218,218 0 1,1 -436,0"/></defs>
+        <circle cx="250" cy="250" r="232" fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width=".8" stroke-dasharray="2 7"/>
+        <circle cx="250" cy="18" r="3.5" fill="currentColor"/>
+        <text><textPath href="#ring" textLength="1366" lengthAdjust="spacing">AI’S CLEVER. WHAT YOU DO WITH IT IS THE INTERESTING BIT. · AI’S CLEVER. WHAT YOU DO WITH IT IS THE INTERESTING BIT. ·</textPath></text>
+      </svg>
+      <div class="arch"><img src="img/hannah-desk.webp" alt="Hannah at her laptop in front of a blue floral blind" width="1000" height="1000"></div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
 </header>
 
-<main id="main">
-
-  <!-- Hero -->
-  <section class="hero" id="top">
-    <div class="wrap hero-grid">
-      <div>
-        <h1>Marketing, systems and founder support for growing businesses</h1>
-        <p class="lede">I help founders get their marketing done and their business running more smoothly, including setting up AI workflows and automations that save real time. Strategy and the doing, from one person.</p>
-        <div class="hero-cta">
-          <a class="btn" href="#book">Book a call</a>
-          <a class="text-link" href="#start">See where to start</a>
-        </div>
-      </div>
-      <img class="photo portrait reveal" src="images/hannah-hero.jpg" alt="Hannah at a table with her laptop, in a sitting room with a floral blind">
-    </div>
-  </section>
-
-  <!-- Marquee -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track" id="marqueeTrack">
-      <span>Content + social</span><span class="dotsep">·</span>
-      <span>LinkedIn</span><span class="dotsep">·</span>
-      <span>Email marketing</span><span class="dotsep">·</span>
-      <span>Website updates</span><span class="dotsep">·</span>
-      <span>Launch support</span><span class="dotsep">·</span>
-      <span>Marketing systems</span><span class="dotsep">·</span>
-      <span>AI workflows + automations</span><span class="dotsep">·</span>
-      <span>Founder support</span><span class="dotsep">·</span>
+<section class="band">
+  <div class="wrap split">
+    <h2 class="rv">You're not behind. You just haven't been shown <em>where to start.</em></h2>
+    <div class="rv" style="--d:.12s">
+      <p class="big">Everyone says you should be using AI. You've tried one of the chatbots, and you can tell there's more it could do.</p>
+      <p>You haven't got time to learn it properly, and you're not sure who to trust with your business. That's not a failing. It's the most sensible place to be.</p>
+      <p>The gap isn't access to AI. It's using it properly, around how you already work.</p>
     </div>
   </div>
+</section>
 
-  <!-- The problem -->
-  <section id="problem">
-    <div class="wrap">
-      <p class="kicker reveal">The problem</p>
-      <div class="problem-grid">
-        <h2 class="reveal">The bit nobody owns</h2>
-        <div class="prose reveal">
-          <p>Most founders I speak to don&rsquo;t have a marketing problem. They have about nine of them, and no way of telling which one matters this month.</p>
-          <p>The website was built two years ago and nobody has touched the copy since. There&rsquo;s an email list somewhere, but the last send went out in March. LinkedIn goes quiet for six weeks and then there are four posts in one week because someone remembered. None of it is bad work. It just isn&rsquo;t joined up, and every decision about it lands back on the same desk.</p>
-          <p class="pull">What&rsquo;s usually missing is clarity, not effort. You need someone who can look across what is happening, help identify the priority and then get the work moving.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Where to start -->
-  <section class="smaller-ways" id="start">
-    <div class="wrap">
-      <h2 class="reveal">Where to start</h2>
-      <div class="prose reveal">
-        <p>Most engagements start with one defined piece and grow from there.</p>
-        <p>So there are three ways in, each with the scope agreed before we start.</p>
-      </div>
-      <div class="smaller-grid">
-        <div class="smaller-card reveal">
-          <h3>Ongoing support</h3>
-          <p>Reliable monthly help with a defined area: content, email marketing, LinkedIn, website updates, marketing admin or founder support. We agree the capacity upfront, so the support stays useful and manageable.</p>
-          <p class="card-close">Scoped around what you need. Let&rsquo;s talk.</p>
-        </div>
-        <div class="smaller-card reveal">
-          <h3>Marketing and business partnership</h3>
-          <p>For founders who need someone across the bigger picture. I help decide what matters, connect the different parts and deliver the work across content, email, websites, campaigns, systems and launches.</p>
-          <p class="card-close">A small number of clients at a time. Let&rsquo;s talk about fit.</p>
-        </div>
-        <div class="smaller-card reveal">
-          <h3>Projects and AI setup</h3>
-          <p>Fixed-scope pieces of work with a clear outcome: an email system, a website refresh, a content plan, or getting AI and automations set up properly in your business. Often the best way to start.</p>
-          <p class="card-close">Fixed scope, agreed before we start. Tell me what you need.</p>
-        </div>
-      </div>
-      <p class="smaller-close reveal">You do not need to hand over your entire marketing function to work with me. We can start with the part that would make the biggest difference now.</p>
-    </div>
-  </section>
-
-  <!-- Who this works for -->
-  <section id="who">
-    <div class="wrap">
-      <h2 class="reveal">Who this works for</h2>
-      <div class="prose reveal">
-        <p>I work best with founder-led businesses that are growing and need someone who can own a piece of it properly.</p>
-        <p>You might have marketing happening across a few different places, content that never quite gets finished, a website that needs attention, emails you keep meaning to send, or simply too many things sitting with you.</p>
-        <p>You might need focused support with one area, or someone who can step back, look across the bigger picture and help work out what needs doing next.</p>
-        <p>Either way, I tend to work best with founders who want someone they can trust to think, organise and get things done, rather than simply wait for a list of instructions.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- When you need someone across the bigger picture -->
-  <section id="partnership">
-    <div class="wrap">
-      <h2 class="reveal">When you need someone across the bigger picture</h2>
-      <div class="prose reveal">
-        <p>For partnership clients, I work like a marketing lead inside the business: close enough to understand how it fits together, and hands-on enough to make things happen. I help choose the priorities, organise the work and deliver it.</p>
-        <p>There is strategic thinking involved, but the work does not stop at recommendations. Most of my time is spent creating, organising and moving the agreed priorities forward. You get a set amount of my capacity each month, agreed upfront, so it never turns into an open-ended &ldquo;whatever you need&rdquo; arrangement that quietly balloons.</p>
-        <p>You&rsquo;ll always know what&rsquo;s happening this month and why.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Client words -->
-  <section class="words" aria-label="Client words">
-    <div class="wrap">
-      <p class="kicker reveal">Client words</p>
-      <div class="carousel reveal" id="quoteCarousel" tabindex="0" aria-label="Client feedback, scroll horizontally">
-        <figure class="quote-card">
-          <blockquote>I would absolutely recommend Hannah. She is not for someone who is just looking for a basic VA to execute tasks. Hannah is best matched for businesses who are already operating and are wanting to go to the next level given her exceptional skills and qualities.</blockquote>
-          <cite>Stacy Townsend, Women Wired for Wealth</cite>
-        </figure>
-        <figure class="quote-card">
-          <blockquote>A blend of strategic understanding, creative flair and detailed execution. What stands out most is how easy she makes collaboration feel.</blockquote>
-          <cite>Gret Batchelar, founder of Conscious Working</cite>
-        </figure>
-        <figure class="quote-card">
-          <blockquote>Hannah takes time to learn about and get a feel for your brand. She instantly understood, intuitively, what messages I wanted to convey. Incredibly approachable and warm, and I would recommend her highly.</blockquote>
-          <cite>Maria, founder of Herstorical Tours, London</cite>
-        </figure>
-        <figure class="quote-card">
-          <blockquote>The branding doesn&rsquo;t feel as though it&rsquo;s been influenced by an algorithm or a feed. It feels evergreen while still feeling current. There&rsquo;s a human touch to it that people will really appreciate.</blockquote>
-          <cite>Client feedback, shared with permission</cite>
-        </figure>
-        <figure class="quote-card">
-          <blockquote>She took the initiative to create something based on what she knew about the business and its goals.</blockquote>
-          <cite>Client feedback, shared with permission</cite>
-        </figure>
-        <figure class="quote-card">
-          <blockquote>Highly personable and committed to you and your business, not only the task at hand.</blockquote>
-          <cite>Client feedback, shared with permission</cite>
-        </figure>
-        <figure class="quote-card">
-          <blockquote>Exceptional initiative, persistence with follow-up, and highly organised.</blockquote>
-          <cite>Client feedback, shared with permission</cite>
-        </figure>
-      </div>
-      <div class="carousel-nav">
-        <button type="button" id="quotePrev" aria-label="Previous quote">&larr;</button>
-        <button type="button" id="quoteNext" aria-label="Next quote">&rarr;</button>
-      </div>
-      <p class="words-closing reveal">Think beyond the task. Keep the scope clear.</p>
-    </div>
-  </section>
-
-  <!-- Case studies -->
-  <section class="cases" id="cases">
-    <div class="wrap">
-      <p class="kicker reveal">Selected work</p>
-      <h2 class="case-lead reveal">Conscious leadership work that had outgrown its own marketing.</h2>
-
-      <div class="case reveal">
-        <div class="case-left">
-          <img class="case-portrait" src="images/gret-portrait.jpg" alt="Gret Batchelar, founder of Conscious Working" loading="lazy">
-          <p class="case-name">Gret Batchelar</p>
-          <p class="case-sub">Founder of Conscious Working</p>
-        </div>
-        <div class="case-right">
-          <div class="case-intro">
-            <p>Gret spent years as a VP before becoming a conscious leadership practitioner. Her business, Conscious Working, brings ancient wisdom into the practical reality of leading a team today, through retreats and programmes for leaders and the people around them.</p>
-            <p>The work itself was strong. What surrounded it just hadn&rsquo;t caught up yet: a launch on the way, systems ready to be set up properly, and a brand that no longer matched where the business had grown to. We didn&rsquo;t try to fix everything at once. We picked an order and worked through it.</p>
-          </div>
-          <div class="timeline">
-            <div class="month"><div class="m">Month one</div><div class="w">Launch support, and a new filing system set up across the drive, so everything had a clear home and the team could find what they needed fast.</div></div>
-            <div class="month"><div class="m">Month two</div><div class="w">A brand refresh and repositioning, then social content that felt like her and aligned with what Conscious Working is really about.</div></div>
-            <div class="month"><div class="m">Month three</div><div class="w">Email marketing and funnels: turning quiet interest into a path someone could actually follow.</div></div>
-            <div class="month"><div class="m">Month four</div><div class="w">Website updates and LinkedIn planned, written and scheduled, with a lead tracker so we could finally see where enquiries were coming from.</div></div>
-          </div>
-        </div>
-        <div class="case-quote">
-          <blockquote>Hannah is a joy to work with. From the start there was an ease that things would be taken care of. She picks up on priorities quickly, tracks her work clearly and communicates progress and timelines without ever having to chase. Hannah has a genuinely positive attitude to work, and is deeply trustworthy. I&rsquo;ve been able to hand things over and know that they will get picked up, tracked and delivered. This is the kind of autonomy that is rare.</blockquote>
-          <cite>Gret Batchelar, founder of Conscious Working</cite>
-        </div>
-      </div>
-
-      <!-- Empty "Selected work" slots. Hidden until there is real content.
-           Delete these two comment markers to bring them back. -->
-      <!--
-      <div class="case-placeholder reveal">
-        <p class="ph-tag">Placeholder, to be filled in</p>
-        <h3>[CASE STUDY 2: client name and what the business does]</h3>
-        <ul>
-          <li>[The brief: where the business was when we started]</li>
-          <li>[What I did: the work, month by month if it ran that way]</li>
-          <li>[The result: what changed, with a real number if there is one]</li>
-          <li>[Client quote, and whether they are happy to be named]</li>
-          <li>[Portrait photo, if they have one to share]</li>
-        </ul>
-      </div>
-
-      <div class="case-placeholder reveal">
-        <p class="ph-tag">Placeholder, to be filled in</p>
-        <h3>[CASE STUDY 3: client name and what the business does]</h3>
-        <ul>
-          <li>[The brief: where the business was when we started]</li>
-          <li>[What I did: the work, month by month if it ran that way]</li>
-          <li>[The result: what changed, with a real number if there is one]</li>
-          <li>[Client quote, and whether they are happy to be named]</li>
-          <li>[Portrait photo, if they have one to share]</li>
-        </ul>
-      </div>
-      -->
-    </div>
-  </section>
-
-  <!-- What I can help with -->
-  <section id="scope">
-    <div class="wrap">
-      <h2 class="reveal">What I can help with</h2>
-      <div class="prose reveal">
-        <p>Marketing strategy and the decisions underneath it. Content, messaging and LinkedIn support. Email marketing and the sequences that sit behind it. Websites, whether that&rsquo;s a rebuild or just keeping the thing current. Launches. And the systems that hold all of it together so it keeps running when you&rsquo;re busy.</p>
-        <p>AI workflows and automations run through all of it: setting up AI tools around how your business already works, automating repetitive admin, building dashboards that pull information into one place, and getting you confident using AI yourself.</p>
-        <p>Not every client needs every part. Most need three or four, joined up properly.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- The businesses I'm drawn to -->
-  <section id="niche">
-    <div class="wrap">
-      <div class="how-grid">
-        <img class="photo reveal" src="images/staircase-flowers.jpg" style="aspect-ratio: 4/5;" alt="A warm hallway with a curving wooden banister, wildflowers in glass bottles and a gallery wall. Photo by Hannah." loading="lazy">
-        <div class="prose reveal">
-          <h2>The businesses I&rsquo;m drawn to</h2>
-          <p>The ones built around an experience. Boutique travel, retreats, small hotels, places where how something feels matters as much as what it costs.</p>
-          <p>That&rsquo;s partly personal. I shoot film, I pay attention to how a place is put together, and I think that instinct earns its keep when you&rsquo;re selling something people have to picture before they can buy it.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- How I work -->
-  <section class="how" id="how">
-    <div class="wrap">
-      <p class="kicker reveal">How I work</p>
-      <div class="how-grid">
-        <img class="photo reveal" src="images/hannah-window.jpg" style="aspect-ratio: 4/5;" alt="A laptop and a single rose on a wooden table by a tall sash window" loading="lazy">
-        <div class="prose reveal">
-          <h2>Ten years as the person who makes things happen.</h2>
-          <p>I spent around ten years as an executive assistant and right hand to senior people before I moved into marketing. New Zealand government first, including the Ministry of Justice and writing the minutes for senior COVID meetings at the Ministry of Education. Then film and TV production, including VFX coordinating on Prehistoric Planet, the David Attenborough series. Then fast-growing companies, where I saw how a business works from the inside.</p>
-          <p>That work taught me to be everywhere at once, absorb everything, and spot what&rsquo;s about to go wrong before it does. Marketing turned out to need the same things.</p>
-          <p>Plenty of marketers can produce ideas. Fewer will sit inside your business and make them happen.</p>
-          <p>Slack Monday to Friday, response within one working day, and a monthly call that&rsquo;s live rather than a voice note.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- About -->
-  <section class="about" id="about">
-    <div class="wrap">
-      <div class="about-grid">
-        <div class="about-photos reveal">
-          <img class="photo portrait" src="images/hannah-portrait.jpg" alt="Hannah outdoors in the sun, smiling">
-          <img class="photo square" src="images/hannah-barney.jpg" alt="Barney, a red golden retriever, sitting in dappled woodland light" loading="lazy">
-        </div>
-        <div class="prose reveal">
-          <h2>About</h2>
-          <p>I&rsquo;m Hannah. Ten years working as a right hand to senior people sits behind how I work now. You deal with me directly, and I stay close enough to understand how your business fits together.</p>
-          <p>I work with founder-led businesses whose marketing has grown scattered as they&rsquo;ve grown. I take on a handful of clients at a time rather than many at arm&rsquo;s length, and that is on purpose.</p>
-          <p>Outside work I shoot film photography, mostly on a Fuji X100VI, which is where the eye for how things look comes from.</p>
-          <p>I&rsquo;m based just outside London and work with clients wherever they are.</p>
-          <p>More and more, I&rsquo;m building AI workflows for clients that save them time and help their business run more smoothly. A person always reviews what goes out, and client work has to sound like them.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Book a call -->
-  <section class="book" id="book">
-    <div class="wrap">
-      <p class="kicker reveal">Book a discovery call</p>
-      <h2 class="reveal">30 minutes. Mostly me asking questions.</h2>
-      <div class="prose reveal">
-        <p class="lede">A conversation about your business and how marketing looks from where you sit. If I can help, I’ll suggest a clear starting point and explain what it would cost. If I can’t, I’ll say so and tell you where I’d look instead.</p>
-      </div>
-
-      <div class="book-panel reveal">
-        <form id="qualifyForm" novalidate>
-          <p class="step-label">A few questions first, so the call starts useful</p>
-          <div class="field">
-            <label for="q1">Which best describes the business today?</label>
-            <select id="q1" name="q1" required>
-              <option value="" selected disabled>Choose the closest fit</option>
-              <option>Just me</option>
-              <option>Me + a small freelance/contractor team</option>
-              <option>2–5 employees</option>
-              <option>6–15 employees</option>
-              <option>15+ employees</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="q2">How is marketing currently handled?</label>
-            <select id="q2" name="q2" required>
-              <option value="" selected disabled>Choose the closest fit</option>
-              <option>Mostly by me</option>
-              <option>Shared between a few people</option>
-              <option>A freelancer or agency helps</option>
-              <option>We have someone in-house</option>
-              <option>It varies / there isn&rsquo;t really a system</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="q3">How do you use AI at the moment?</label>
-            <select id="q3" name="q3" required>
-              <option value="" selected disabled>Choose the closest fit</option>
-              <option>Not at all yet</option>
-              <option>Dabbling, with ChatGPT or similar</option>
-              <option>Using it regularly for a few things</option>
-              <option>Using it a lot</option>
-            </select>
-          </div>
-          <div class="field">
-            <fieldset>
-              <legend>Where would you most like help?</legend>
-              <div class="check-list">
-                <label><input type="checkbox" name="help" value="Marketing and content"><span>Marketing and content</span></label>
-                <label><input type="checkbox" name="help" value="Systems and admin"><span>Systems and admin</span></label>
-                <label><input type="checkbox" name="help" value="AI workflows and automation"><span>AI workflows and automation</span></label>
-                <label><input type="checkbox" name="help" value="Not sure yet, that&rsquo;s partly why I&rsquo;m booking"><span>Not sure yet, that&rsquo;s partly why I&rsquo;m booking</span></label>
-              </div>
-            </fieldset>
-          </div>
-          <div class="field">
-            <label for="q5">Anything you&rsquo;d like me to know before we talk?</label>
-            <textarea id="q5" name="q5"></textarea>
-            <p class="field-note">Optional.</p>
-          </div>
-          <div class="book-actions">
-            <button class="btn" type="submit">Choose a time</button>
-            <a class="book-skip text-link" href="https://calendly.com/hello-hannahverdant-call/discovery-call"
-               id="skipToCalendar" target="_blank" rel="noopener noreferrer">or skip straight to the calendar</a>
-          </div>
-        </form>
-
-        <div id="calendly-embed" aria-live="polite"></div>
-        <p class="calendly-fallback" id="calendlyFallback" hidden>
-          If the calendar doesn’t load,
-          <a class="text-link" href="https://calendly.com/hello-hannahverdant-call/discovery-call" target="_blank" rel="noopener noreferrer">book directly on Calendly</a>.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Instagram -->
-  <section class="insta" aria-label="Instagram">
-    <div class="wrap">
-      <div class="insta-head">
-        <p class="kicker" style="margin-bottom:0;">From Instagram</p>
-        <a class="text-link" href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer" style="font-size:14px;">@hannahverdant</a>
-      </div>
-      <div class="insta-grid reveal" id="instaGrid">
-        <!-- Placeholder tiles: replace with a live feed widget (e.g. Behold or LightWidget)
-             before launch, or keep as brand tiles linking to the profile. -->
-        <a class="insta-tile t-moss" href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer"><span>what I’ve noticed&hellip;</span></a>
-        <a class="insta-tile t-ivory" href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer"><span>behind the business</span></a>
-        <a class="insta-tile t-blue" href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer"><span>a considered life</span></a>
-        <a class="insta-tile t-moss" href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer"><span>marketing philosophy</span></a>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer>
+<section class="band" style="background:var(--cream2)">
   <div class="wrap">
-    <div class="foot-grid">
-      <a class="logotype" href="#top" aria-label="Back to top">
-        <span class="caps">HANNAH</span>
-        <span class="ital">verdant</span>
-      </a>
-      <div class="foot-links">
-        <a href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://www.linkedin.com/in/hannah-verdant-553a20406" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="mailto:hello@hannahverdant.co">hello@hannahverdant.co</a>
+    <h2 class="rv">AI’s clever. <em>What you do with it is the interesting bit.</em></h2>
+    <div class="thread">
+      <svg viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path id="tp" d="M56,0 C300,70 420,-20 600,0 S900,70 1144,0"/></svg>
+      <div class="steps">
+        <div class="step rv"><div class="node"><svg viewBox="0 0 48 48"><rect x="18" y="6" width="12" height="22" rx="6"/><path d="M11 22a13 13 0 0 0 26 0M24 35v7M17 42h14"/></svg></div><div><p class="who">You</p><h3>You start it</h3><p>A voice note, something you've written, or just how you'd like the work to run.</p></div></div>
+        <div class="step rv" style="--d:.15s"><div class="node"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="4"/><circle cx="24" cy="24" r="12" stroke-dasharray="3 4"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6"/></svg></div><div><p class="who">The system</p><h3>AI does the middle</h3><p>It drafts the first version, whether that's a process, a post or an email, in your voice and around how you work.</p></div></div>
+        <div class="step rv" style="--d:.3s"><div class="node"><svg viewBox="0 0 48 48"><path d="M10 25l9 9 19-20"/></svg></div><div><p class="who">A person</p><h3>It still sounds like you</h3><p>Nothing goes out until it does. Human judgement at the start and the end, every time.</p></div></div>
       </div>
     </div>
-    <div class="foot-line">
-      <span>&copy; <span id="year">2026</span> Hannah Verdant &middot; Near London, working worldwide</span>
-      <span>calm, considered, curious</span>
+    <p class="note rv">AI is how I work, not what you're buying. You're buying time back, and work that still sounds like you.</p>
+  </div>
+</section>
+
+<section class="band" id="ways">
+  <div class="wrap">
+    <h2 class="rv">Ways to work <em>together</em></h2>
+    <div class="cards">
+      <a class="card first rv" href="setup-day.html"><span class="tag">Start here</span><h3>AI Setup</h3><p>For when you know AI could help, but not where. We find the two jobs it should take off your plate, and I set them up in the tool you already use. About two hours of your time, then four weeks of support.</p><span class="more">How it works <span class="ar">→</span></span></a>
+      <a class="card rv" style="--d:.1s" href="right-hand.html"><span class="tag">Ongoing</span><h3>Strategic Right Hand</h3><p>For established businesses that want steady help on one or two areas each month. A monthly retainer, starting with a setup.</p><span class="more">What it looks like <span class="ar">→</span></span></a>
+      <a class="card dim rv" style="--d:.2s" href="content-system.html"><span class="tag">Coming soon</span><h3>The Thoughtful Content System</h3><p>Content that starts with your own thinking and still sounds like you. Set up with you, or handled for you every month.</p><span class="more">Hear about it first <span class="ar">→</span></span></a>
+    </div>
+    <p class="under rv">Most of this starts with a setup, so we both know what we're building before you commit to more.</p><p class="under rv" style="margin-top:14px;max-width:62ch"><b>Need something specific?</b> A dashboard, an automation, or something you haven't named yet, built thoughtfully around how your business works. <a href="#book" style="color:var(--deep);font-weight:700;text-decoration:underline;text-underline-offset:3px">Book a call</a> and we'll talk it through.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap keep">
+    <div class="stars rv"><span>What I keep human</span></div>
+    <div class="rv" style="--d:.1s">
+      <h2>Safe hands, <em>plainly said.</em></h2>
+      <ul class="list">
+        <li><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg><span>I never ask for your logins.</span></li>
+        <li><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg><span>Money, contracts and sensitive conversations stay with you. Every setup comes with a "keep human" list.</span></li>
+        <li><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg><span>You check everything before it goes out.</span></li>
+        <li><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg><span>It's built in the tool you already have, Claude or ChatGPT. No new subscriptions.</span></li>
+      </ul>
     </div>
   </div>
-</footer>
+</section>
 
-<script>
-(function () {
-  "use strict";
+<section class="band" style="background:var(--cream2)">
+  <div class="wrap">
+    <h2 class="rv">In their <em>words</em></h2>
+    <div class="pair">
+      <figure class="pq rv"><blockquote>A blend of strategic understanding, creative flair and detailed execution. What stands out most is how easy she makes collaboration feel.</blockquote><figcaption><b>Gret Batchelar</b><span>Founder of Morning Star</span></figcaption></figure>
+      <figure class="pq rv" style="--d:.12s"><blockquote>I would absolutely recommend Hannah. She is not for someone who is just looking for a basic VA to execute tasks. Hannah is best matched for businesses who are already operating and are wanting to go to the next level given her exceptional skills and qualities.</blockquote><figcaption><b>Stacy Townsend</b><span>Women Wired for Wealth</span></figcaption></figure>
+    </div>
+    </div>
+</section>
 
-  // Current year
-  document.getElementById("year").textContent = new Date().getFullYear();
+<section class="band" id="hello">
+  <div class="wrap hello">
+    <img class="rv" src="img/hannah-portrait.webp" alt="Hannah smiling, sitting outside in the sun" width="640" height="830" loading="lazy">
+    <div class="rv" style="--d:.1s">
+      <h2>A bit about me.</h2>
+      <p class="big">I spent about ten years as the right hand to senior people, in film and TV production and fast-growing companies. I've absorbed a lot of businesses over the years. I've seen how the good ones run, and I'm good at connecting the dots.</p>
+      <p>I keep up with AI and I can see the value it brings to a business. I also get how overwhelming it can be. I work with people who know they have a great business and know they need to bring more AI into it, but want to be thoughtful about how.</p><p>I like my work. I also quite like closing my laptop, and I want my clients to be able to do a bit more of that too. That's what I like about AI: it can do some of the heavy lifting, so you can shut the laptop while there's still a bit of evening left.</p>
+      </div>
+  </div>
+</section>
 
-  // Duplicate marquee content so the loop is seamless. The animation travels
-  // -50%, so one pass has to be at least as wide as the viewport or the reset
-  // exposes bare background at the right edge on wide screens.
-  var track = document.getElementById("marqueeTrack");
-  var marqueeBase = track.innerHTML;
-  while (track.getBoundingClientRect().width < window.innerWidth) {
-    track.innerHTML += marqueeBase;
-  }
-  track.innerHTML += track.innerHTML;
+<section class="band book" id="book">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap bgrid">
+    <div class="rv">
+      <h2>30 minutes. <em>Mostly me asking questions.</em></h2>
+      <p class="big" style="color:var(--cream);margin-top:22px">A conversation about your business and where you'd like to get to.</p>
+      <p>If I can help, I'll suggest a clear starting point and explain what it would cost. If I can't, I'll say so and tell you where I'd look instead.</p>
+    </div>
+    <div class="rv" style="--d:.1s">
+    <form id="f" novalidate>
+      <label class="fld"><span>Which best describes the business today?</span><select name="q1" required><option value="" selected disabled>Choose the closest fit</option><option>Just me</option><option>Me + a small freelance/contractor team</option><option>2–5 employees</option><option>6–15 employees</option><option>15+ employees</option></select></label>
+      <label class="fld"><span>What takes up most of your week?</span><select name="q2" required><option value="" selected disabled>Choose the closest fit</option><option>Client work, with little time left over</option><option>Admin and running the business</option><option>Marketing and content</option><option>People and team</option><option>I'm not sure yet</option></select></label>
+      <fieldset><legend>How do you use AI at the moment?</legend><div class="chips">
+        <label><input type="radio" name="q3" value="Not at all yet" required><span>Not at all yet</span></label><label><input type="radio" name="q3" value="Dabbling"><span>Dabbling</span></label><label><input type="radio" name="q3" value="Using it regularly for a few things"><span>Regularly, for a few things</span></label><label><input type="radio" name="q3" value="Using it a lot"><span>A lot</span></label></div></fieldset>
+      <fieldset><legend>Where would you most like help?</legend><div class="chips"><label><input type="checkbox" name="help" value="Finding where AI helps me"><span>Finding where AI helps me</span></label><label><input type="checkbox" name="help" value="Content that sounds like me"><span>Content that sounds like me</span></label><label><input type="checkbox" name="help" value="Steady monthly help with operations and systems"><span>Steady monthly help</span></label><label><input type="checkbox" name="help" value="Something built just for me"><span>Something built for me</span></label><label><input type="checkbox" name="help" value="Not sure yet, that's partly why I'm booking"><span>Not sure yet</span></label></div></fieldset>
+      <label class="fld"><span>Anything you'd like me to know? <span class="small">Optional</span></span><textarea name="q5"></textarea></label>
+      <div><button class="btn" type="submit">Choose a time <span class="ar">→</span></button> <a class="ghost" id="skip" href="https://calendly.com/hello-hannahverdant-call/discovery-call" target="_blank" rel="noopener noreferrer">or skip to the calendar</a></div>
+    </form>
+    <div id="calendly-embed" aria-live="polite"></div>
+    <p class="fb" id="fallback" hidden>If the calendar doesn't load, <a href="https://calendly.com/hello-hannahverdant-call/discovery-call" target="_blank" rel="noopener noreferrer">book directly on Calendly</a>.</p>
+    </div>
+  </div>
+</section>
 
-  // Scroll reveals
-  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var reveals = document.querySelectorAll(".reveal");
-  if (!reduced && "IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-      });
-    }, { threshold: 0.12 });
-    reveals.forEach(function (el) { io.observe(el); });
-  } else {
-    reveals.forEach(function (el) { el.classList.add("in"); });
-  }
+<section class="band insta" aria-label="Instagram"><div class="wrap"><div class="insta-head rv"><h2>From <em>Instagram</em></h2><a class="ghost" style="color:var(--ink)" href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer">@hannahverdant <span class="ar">→</span></a></div><div class="insta-grid rv" id="instaGrid"><a class="insta-tile" href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer"><span>Behind the business</span></a><a class="insta-tile" href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer"><span>How I work</span></a><a class="insta-tile" href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer"><span>AI, plainly said</span></a><a class="insta-tile" href="https://www.instagram.com/hannahverdant" target="_blank" rel="noopener noreferrer"><span>Follow along</span></a></div></div></section>
+<footer><div class="wrap"><span>© 2026 Hannah Verdant · Near London, working worldwide</span><span><a href="mailto:hello@hannahverdant.co">hello@hannahverdant.co</a> · <a href="https://www.instagram.com/hannahverdant">Instagram</a> · <a href="https://www.linkedin.com/in/hannah-verdant-553a20406">LinkedIn</a></span></div></footer>
 
-  // Client words: arrow buttons scroll one card at a time.
-  var carousel = document.getElementById("quoteCarousel");
-  function slide(dir) {
-    var card = carousel.querySelector(".quote-card");
-    carousel.scrollBy({ left: dir * (card.offsetWidth + 20), behavior: reduced ? "auto" : "smooth" });
-  }
-  document.getElementById("quotePrev").addEventListener("click", function () { slide(-1); });
-  document.getElementById("quoteNext").addEventListener("click", function () { slide(1); });
-
-  // Booking: qualifying questions -> inline Calendly with answers prefilled.
-  // Replace CALENDLY_URL with the real event link before launch. If the Calendly
-  // account supports Routing Forms, you can point this at the routing form URL
-  // instead and remove the question form above.
-  var CALENDLY_URL = "https://calendly.com/hello-hannahverdant-call/discovery-call";
-  var form = document.getElementById("qualifyForm");
-  var embed = document.getElementById("calendly-embed");
-  var fallback = document.getElementById("calendlyFallback");
-  var loaded = false;
-
-  function openCalendly(answers) {
-    if (loaded) { embed.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" }); return; }
-    loaded = true;
-    embed.classList.add("open");
-    fallback.hidden = false;
-    var s = document.createElement("script");
-    s.src = "https://assets.calendly.com/assets/external/widget.js";
-    s.async = true;
-    s.onload = function () {
-      if (!window.Calendly) return;
-      var url = CALENDLY_URL + "?hide_gdpr_banner=1";
-      if (answers) {
-        url += Object.keys(answers).map(function (k) {
-          return "&" + k + "=" + encodeURIComponent(answers[k]);
-        }).join("");
-      }
-      window.Calendly.initInlineWidget({
-        url: url,
-        parentElement: embed,
-        prefill: { customAnswers: answers || {} }
-      });
-      embed.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
-    };
-    s.onerror = function () { fallback.hidden = false; };
-    document.body.appendChild(s);
-  }
-
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    if (!form.reportValidity()) return;
-    openCalendly({
-      a1: form.q1.value,
-      a2: form.q2.value.slice(0, 200),
-      a3: form.q3.value,
-      a4: [].slice.call(form.querySelectorAll('input[name="help"]:checked'))
-             .map(function (c) { return c.value; }).join("; "),
-      a5: form.q5.value.slice(0, 800)
-    });
-  });
-
-  document.getElementById("skipToCalendar").addEventListener("click", function (e) {
-    e.preventDefault();
-    openCalendly(null);
-  });
-
-  // Live Instagram feed. Connect the Instagram account at behold.so (free),
-  // then paste the feed URL it gives you between the quotes below. The four
-  // tiles become the latest posts; if the feed is empty or unreachable, the
-  // brand tiles above stay as they are.
-  var BEHOLD_FEED_URL = "https://feeds.behold.so/DGjcBh60k5lCHwBLkwDP";
-  if (BEHOLD_FEED_URL) {
-    fetch(BEHOLD_FEED_URL)
-      .then(function (r) { return r.json(); })
-      .then(function (data) {
-        var posts = (data.posts || []).slice(0, 4);
-        var tiles = document.querySelectorAll("#instaGrid .insta-tile");
-        posts.forEach(function (post, i) {
-          var tile = tiles[i];
-          if (!tile) return;
-          // Prefer Behold's own hosted image for every post type. Instagram's
-          // raw CDN links are time-signed and expire, which would blank the
-          // tile out later; Behold's stay valid.
-          var hosted = post.sizes && post.sizes.medium && post.sizes.medium.mediaUrl;
-          var src = hosted
-            || (post.mediaType === "VIDEO" ? post.thumbnailUrl : post.mediaUrl)
-            || "";
-          if (!src) return;
-          var img = document.createElement("img");
-          img.src = src;
-          img.alt = ((post.prunedCaption || post.caption || "Instagram post") + "").slice(0, 120);
-          img.loading = "lazy";
-          if (post.permalink) tile.href = post.permalink;
-          tile.classList.add("has-photo");
-          tile.appendChild(img);
-        });
-      })
-      .catch(function () { /* keep brand tiles */ });
-  }
-})();
-</script>
-
+<script src="site.js"></script>
 </body>
 </html>
