@@ -1,235 +1,75 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hannah Verdant | Marketing, systems and founder support</title>
-<meta name="description" content="Marketing, systems and founder support for growing businesses. Book a 30-minute discovery call.">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#F2EEE1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hannah Verdant | AI setup and integration, done thoughtfully</title>
+<meta name="description" content="AI tips from a freelancer building a portfolio career. I set up Claude and ChatGPT properly, tailored to how you work.">
 <meta name="robots" content="noindex">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F2EEE1'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23591826'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;1,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#F5F3EF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hannah Verdant">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://hannahverdant.co/link.html">
+<meta property="og:title" content="Hannah Verdant | AI setup and integration, done thoughtfully">
+<meta property="og:description" content="AI tips from a freelancer building a portfolio career. I set up Claude and ChatGPT properly, tailored to how you work.">
+<meta property="og:image" content="https://hannahverdant.co/images/share-card-2026-12.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hannah Verdant, AI setup and integration, done thoughtfully">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hannah Verdant | AI setup and integration, done thoughtfully">
+<meta name="twitter:description" content="AI tips from a freelancer building a portfolio career. I set up Claude and ChatGPT properly, tailored to how you work.">
+<meta name="twitter:image" content="https://hannahverdant.co/images/share-card-2026-12.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232b211d'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23c9a86a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --ivory: #F2EEE1;
-    --moss: #5C5A2E;
-    --blue: #A8BDB8;
-    --wine: #591826;
-    --ink: #241C1A;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    background: #E4E0D3;
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    font-family: 'Work Sans', sans-serif;
-    color: var(--ink);
-    padding: 32px 12px;
-  }
-  @media (max-width: 440px) { body { padding: 0; background: var(--ivory); } }
-  .page {
-    width: 100%;
-    max-width: 400px;
-    background: var(--ivory);
-    border-radius: 4px;
-    overflow: hidden;
-    box-shadow: 0 20px 60px rgba(36,28,26,0.15);
-  }
-  @media (max-width: 440px) { .page { box-shadow: none; border-radius: 0; } }
-  .block { padding: 36px 28px; }
-  .block + .block { border-top: 1px solid rgba(36,28,26,0.08); }
-
-  a:focus-visible, button:focus-visible { outline: 2px solid var(--wine); outline-offset: 3px; }
-
-  /* Header */
-  .header { text-align: center; padding-top: 48px; padding-bottom: 30px; }
-  .logo-caps {
-    font-family: 'Fraunces', serif;
-    font-weight: 500;
-    font-size: 26px;
-    letter-spacing: 0.2em;
-    color: var(--ink);
-  }
-  .logo-italic {
-    font-family: 'Fraunces', serif;
-    font-style: italic;
-    font-weight: 400;
-    font-size: 30px;
-    color: var(--moss);
-    margin-top: -2px;
-  }
-  .tagline {
-    margin-top: 18px;
-    font-size: 13.5px;
-    line-height: 1.6;
-    color: var(--ink);
-    max-width: 260px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  /* Photo placeholder */
-  .photo {
-    aspect-ratio: 4 / 5;
-    background: repeating-linear-gradient(
-      135deg,
-      var(--moss),
-      var(--moss) 10px,
-      #545230 10px,
-      #545230 20px
-    );
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-  }
-  .photo span {
-    font-family: 'Work Sans', sans-serif;
-    font-size: 11px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--ivory);
-    opacity: 0.85;
-    padding: 10px 16px;
-    border: 1px solid rgba(242,238,225,0.5);
-  }
-  .photo.wide { aspect-ratio: 4/3; background: repeating-linear-gradient(135deg, var(--blue), var(--blue) 10px, #93a7a2 10px, #93a7a2 20px); }
-  .photo.wide span { color: var(--ink); border-color: rgba(36,28,26,0.35); }
-  img.photo { object-fit: cover; width: 100%; display: block; }
-
-  /* Intro */
-  .intro p { font-size: 14.5px; line-height: 1.75; }
-  .intro p + p { margin-top: 14px; }
-
-  /* Primary CTA */
-  .cta-block { text-align: center; padding: 32px 28px 8px; }
-  .cta-btn {
-    display: block;
-    width: 100%;
-    background: var(--wine);
-    color: var(--ivory);
-    font-family: 'Work Sans', sans-serif;
-    font-weight: 600;
-    font-size: 15px;
-    letter-spacing: 0.02em;
-    text-decoration: none;
-    padding: 17px 20px;
-    border-radius: 3px;
-    transition: background 0.25s ease;
-  }
-  .cta-btn:hover { background: #6d2231; }
-  .cta-sub {
-    margin-top: 12px;
-    font-size: 12px;
-    color: var(--ink);
-    opacity: 0.75;
-  }
-
-  /* Secondary links */
-  .links { padding-top: 8px; }
-  .link-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-    padding: 16px 0;
-    text-decoration: none;
-    color: var(--ink);
-    border-bottom: 1px solid rgba(36,28,26,0.1);
-    font-size: 13.5px;
-    font-weight: 500;
-    min-height: 48px;
-  }
-  .link-row:last-child { border-bottom: none; }
-  .link-row .arrow { opacity: 0.4; font-family: 'Work Sans', sans-serif; }
-  .link-row:hover .arrow { opacity: 0.8; }
-  .link-tag {
-    font-size: 10px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--wine);
-    border: 1px solid rgba(89,24,38,0.35);
-    border-radius: 2px;
-    padding: 2px 6px;
-    margin-left: 8px;
-    white-space: nowrap;
-  }
-
-  /* Signature mark */
-  .signature {
-    text-align: center;
-    padding: 28px 28px 40px;
-  }
-  .dot {
-    width: 8px; height: 8px;
-    background: var(--wine);
-    border-radius: 50%;
-    margin: 0 auto 14px;
-  }
-  .signature p {
-    font-family: 'Fraunces', serif;
-    font-style: italic;
-    font-size: 13.5px;
-    color: var(--moss);
-  }
-  .footer {
-    text-align: center;
-    font-size: 10.5px;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-    color: var(--ink);
-    opacity: 0.4;
-    padding: 20px 28px 32px;
-  }
+@font-face{font-family:"Organic Grain";src:url(fonts/organic-grain.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Organic Grain";font-style:italic;src:url(fonts/organic-grain-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Alte Haas";src:url(fonts/alte-haas.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Alte Haas";font-weight:700;src:url(fonts/alte-haas-bold.woff2) format("woff2");font-display:swap}
+:root{--bg:#F5F3EF;--line:#E7E1D8;--ink:#2B211D;--body:#5B4E47;--blue2:#E7EDF1;--deep:#3F5468;--pill:#D3EB9C;--esp:#2B211D}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.5 "Alte Haas","Helvetica Neue",Arial,sans-serif}
+main{max-width:480px;margin:0 auto;padding:40px 20px 32px;text-align:center}
+.me{width:112px;height:140px;border-radius:22px;object-fit:cover;object-position:50% 20%;margin:0 auto 18px;display:block;box-shadow:0 18px 36px -22px rgba(43,33,29,.5)}
+h1{font-family:"Organic Grain",Georgia,serif;font-weight:400;font-size:34px;line-height:1;color:var(--ink);margin:0 0 10px}
+.tag{text-wrap:balance;font-family:"Instrument Serif",Georgia,serif;font-size:21px;line-height:1.3;color:var(--ink);margin:0 0 6px}
+.tag i{font-family:"Organic Grain",Georgia,serif}
+.sub{font-size:14px;margin:0 0 26px}
+.links{display:grid;gap:12px}
+a.l{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px;padding:14px 20px;border-radius:16px;background:#fff;border:1px solid var(--line);color:var(--ink);text-decoration:none;text-align:left;transition:transform .2s}
+a.l:hover{transform:translateY(-2px)}
+a.l:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+a.l b{display:block;font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:21px;line-height:1.15}
+a.l small{display:block;font-size:13.5px;color:var(--body);margin-top:3px}
+a.l .ar{flex:none;font-size:18px}
+a.l.hot{background:var(--pill);border-color:var(--pill)}
+a.l.hot small{color:var(--ink)}
+a.l.dark{background:var(--esp);border-color:var(--esp);color:#F5F3EF}
+a.l.dark small{color:#CFC6BB}
+.pill{display:inline-block;background:var(--esp);color:#F5F3EF;border-radius:99px;padding:4px 9px;font:700 10px/1.3 "Alte Haas",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.row{display:flex;justify-content:center;gap:18px;margin-top:26px;font-size:14px}
+.row a{color:var(--ink)}
+footer{margin-top:22px;font-size:12.5px;color:#8a7d75}
+@media(prefers-reduced-motion:reduce){a.l{transition:none}}
+.star{width:24px;height:24px;vertical-align:-4px;margin-right:6px;display:inline-block}
 </style>
 </head>
 <body>
-
-<main class="page">
-
-  <div class="block header">
-    <div class="logo-caps">HANNAH</div>
-    <div class="logo-italic">verdant</div>
-    <p class="tagline">Marketing, systems and founder support for growing businesses.</p>
-  </div>
-
-  <img class="photo" src="images/hannah-hero.jpg" alt="Hannah at a table with her laptop, in a sitting room with a floral blind">
-
-  <div class="block intro">
-    <p>Hi, I&rsquo;m Hannah.</p>
-    <p>I help founders get their marketing done and their business running more smoothly, including setting up AI workflows and automations that save real time. Strategy and the doing, from one person.</p>
-  </div>
-
-  <div class="cta-block">
-    <a href="https://calendly.com/hello-hannahverdant-call/discovery-call" class="cta-btn" rel="noopener noreferrer">Book a discovery call</a>
-    <p class="cta-sub">30 minutes. Mostly me asking questions. No pressure either way.</p>
-  </div>
-
-  <div class="block links">
-    <a href="/" class="link-row">
-      <span>The full website</span>
-      <span class="arrow" aria-hidden="true">&rarr;</span>
-    </a>
-    <a href="https://www.linkedin.com/in/hannah-verdant-553a20406" class="link-row" rel="noopener noreferrer">
-      <span>LinkedIn</span>
-      <span class="arrow" aria-hidden="true">&rarr;</span>
-    </a>
-  </div>
-
-  <img class="photo wide" src="images/barney-beach.jpg" alt="Barney the dog walking along the beach, with a lifeguard truck and the sea behind">
-
-  <div class="signature">
-    <div class="dot"></div>
-    <p>calm, considered, curious</p>
-  </div>
-
-  <div class="footer">Hannah Verdant</div>
-
+<main>
+  <img class="me" src="img/hannah-hero-portrait.webp" alt="Hannah Verdant" width="800" height="1000">
+  <h1>Hannah Verdant</h1>
+  <p class="tag">AI tips from a freelancer building a portfolio career.</p>
+  <p class="sub">I set up Claude and ChatGPT properly, tailored to how you work.</p>
+  <nav class="links" aria-label="Links">
+    <a class="l hot" href="setup-day.html"><span><span class="pill">3 beta places</span><b>AI Setup, £110</b><small>A 90-minute one-to-one session, tailored to your business</small></span><span class="ar">→</span></a>
+    <a class="l dark" href="index.html#book"><span><b>Book a call</b><small>30 minutes, mostly me asking questions</small></span><span class="ar">→</span></a>
+    <a class="l" href="right-hand.html"><span><b>Strategic Right Hand</b><small>Steady monthly help for established businesses</small></span><span class="ar">→</span></a>
+    <a class="l" href="index.html"><span><b>My website</b><small>Everything I do, and a bit about me</small></span><span class="ar">→</span></a>
+  </nav>
+  <div class="row"><a href="https://www.linkedin.com/in/hannah-verdant-553a20406" rel="noopener noreferrer">LinkedIn</a><a href="mailto:hello@hannahverdant.co">Email me</a></div>
+  <footer>Near London, working with founders worldwide</footer>
 </main>
-
 </body>
 </html>
