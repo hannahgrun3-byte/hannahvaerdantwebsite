@@ -64,7 +64,7 @@ nav .links a{text-decoration:none}
 .screen .tag small{display:block;font:700 clamp(8px,1vw,11px)/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;margin-bottom:8px}
 .base{position:absolute;left:-7%;right:-7%;bottom:0;height:8%;background:linear-gradient(#D8D2C8,#BDB5AA);border-radius:2px 2px 14px 14px}
 .float{position:absolute;z-index:2;background:#fff;border-radius:12px;box-shadow:0 18px 40px -18px rgba(43,33,29,.35);border:1px solid var(--line);text-align:left;font-size:clamp(9px,1.15vw,12.5px);line-height:1.4;color:var(--ink);padding:1.2% 1.4%}
-.f-chat{left:0;top:16%;width:30%}
+.f-chat{left:0;top:56%;width:30%}
 .f-chat .who{font:700 .8em/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--deep);margin-bottom:.6em}
 .f-chat .msg{background:var(--blue2);border-radius:8px;padding:.6em .8em;margin-bottom:.5em}
 .f-chat .msg.me{background:var(--cream)}
@@ -79,6 +79,34 @@ nav .links a{text-decoration:none}
 .f-brain .lab{color:var(--blue);font-size:.75em;display:block;margin-bottom:.5em}
 @media(max-width:600px){.collage{aspect-ratio:4/4.4}.laptop{left:4%;right:4%;top:20%;bottom:22%}.f-chat{top:0;width:50%}.f-guide{transform:rotate(2deg)}.f-guide{top:1%;width:40%}.f-mail{width:54%;bottom:0;right:0}.f-brain{width:42%;bottom:2%;left:0}.float{font-size:10px;padding:8px}}
 
+@media(max-width:600px){.f-chat{display:none}.laptop{top:24%!important;bottom:20%!important}}
+.app{width:100%;height:100%;border-radius:8px;overflow:hidden;background:#F7F5F1;display:grid;grid-template-columns:30% 1fr;font-size:clamp(6px,1.05vw,11.5px);line-height:1.3;color:var(--ink);text-align:left}
+.side{background:#EDE8E0;padding:8% 7%;display:flex;flex-direction:column;gap:.35em}
+.proj{display:flex;align-items:center;gap:.5em;font-family:var(--og);font-size:1.35em;margin-bottom:.6em}
+.proj i{width:.9em;height:.9em;border-radius:.25em;background:var(--pill);flex:none}
+.sl{margin:.7em 0 .2em;font:700 .72em/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#8a7d75}
+.si{display:flex;gap:.6em;align-items:center;padding:.38em .5em;border-radius:.45em}
+.si b{width:1.1em;text-align:center;color:var(--deep);font-weight:700}
+.si.on{background:#fff;box-shadow:0 1px 0 var(--line)}
+.main{padding:6% 6% 5%;display:flex;flex-direction:column;gap:.9em}
+.mh span{display:block;font:700 .72em/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#8a7d75;margin-bottom:.35em}
+.mh em{font-family:var(--og);font-style:italic;font-size:1.65em;line-height:1.05}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:.8em;flex:1}
+.col{background:#fff;border:1px solid var(--line);border-radius:.7em;padding:.8em}
+.ch{margin:0 0 .5em;font-family:var(--serif);font-size:1.35em}
+.tk{display:flex;justify-content:space-between;align-items:center;gap:.4em;padding:.42em 0;border-top:1px solid var(--line)}
+.tk u{text-decoration:none;background:var(--pill);border-radius:99px;padding:.15em .6em;font-weight:700;font-size:.85em;flex:none}
+.tk u.nx{background:var(--blue2);color:var(--deep)}
+.ask{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--line);border-radius:99px;padding:.55em .55em .55em 1em;color:#8a7d75}
+.ask b{width:1.8em;height:1.8em;border-radius:50%;background:var(--esp);color:#fff;display:grid;place-items:center;flex:none}
+@media(max-width:600px){.app{grid-template-columns:1fr}.side{display:none}}
+.tools{padding:40px 0 48px;text-align:center}
+.tools ul{list-style:none;margin:18px auto 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;max-width:900px}
+.tools li{display:flex;align-items:center;gap:8px;color:#6f6158;font-size:15px}
+.tools svg{width:20px;height:20px;fill:#6f6158;flex:none}
+.tools li i{width:18px;height:18px;border-radius:50%;border:2px solid #6f6158;flex:none}
+.tools li.more{font-family:"Organic Grain",serif;font-style:italic;font-size:19px;color:#2B211D}
+.tnote{margin:18px auto 0;max-width:560px;font-size:15px}
 /* offer block */
 .offer{background:#fff;margin-top:-1px;padding:64px 0;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .offer h2{font-size:clamp(28px,3.6vw,38px)}
@@ -223,6 +251,19 @@ footer .logo{color:#F5F3EF}
 .rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.btn{transition:none}}
+.levels{padding:8px 0 24px;text-align:center}
+.levels h2{font-size:clamp(28px,3.6vw,38px)}
+.levels p.sub{max-width:620px;margin:14px auto 26px;font-size:17px}
+.lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:900px;margin:0 auto}
+.lv div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;text-align:left}
+.lv .lab{display:block;font-size:10px;color:#8a7d75;margin-bottom:10px}
+.lv h3{font-size:24px;margin-bottom:8px}
+.lv p{margin:0;font-size:15px;line-height:1.5}
+@media(max-width:760px){.lv{grid-template-columns:minmax(0,1fr)}}
+.dark-sec .step{background:#E9E5DD;border-color:#E9E5DD}
+.dark-sec .step h3{color:var(--ink)}
+.dark-sec .step p{color:var(--body)}
+.dark-sec .step .lab{color:var(--deep)}
 </style>
 </head>
 <body>
@@ -246,16 +287,42 @@ footer .logo{color:#F5F3EF}
     <h1>Let's set up your Claude or ChatGPT properly, <span class="og">tailored to how you work.</span></h1>
     <p class="lead">The world of work is changing, and keeping up shouldn't be a full-time job. In one 90-minute session, we set up the foundations of a business operating system in the AI you already pay for, focused on the part of your business you need most. Afterwards you get a tailored plan for what to build next.</p>
 
-    <div class="collage" aria-label="A laptop showing Hannah, with a chat window, a tailored plan, a business brain note and a message around it">
+    <div class="collage" aria-label="A laptop showing an organised AI workspace, with a chat window, a tailored plan and a message around it">
       <div class="float f-chat">
         <div class="who">Your voice writer</div>
         <div class="msg me">Turn my call notes into a follow-up email for Jo.</div>
         <div class="msg">Hi Jo, lovely to talk this morning. As promised, here's what we agreed…</div>
       </div>
       <div class="laptop">
-        <div class="screen"><div class="shot">
-          <img src="img/hannah-desk.webp" alt="">
-          <div class="tag"><small>AI Setup with</small>Hannah</div>
+        <div class="screen"><div class="app" role="img" aria-label="An organised AI workspace: a project with a business brain, voice and ground rules, and tidy marketing and operations jobs, each marked ready">
+          <div class="side">
+            <div class="proj"><i></i>Your business HQ</div>
+            <p class="sl">Set up once</p>
+            <div class="si on"><b>◆</b>Business brain</div>
+            <div class="si"><b>✎</b>Your voice</div>
+            <div class="si"><b>✓</b>Ground rules</div>
+            <p class="sl">Jobs</p>
+            <div class="si"><b>→</b>Follow-ups</div>
+            <div class="si"><b>→</b>Enquiry replies</div>
+            <div class="si"><b>→</b>Proposals</div>
+            <div class="si"><b>→</b>Content plan</div>
+          </div>
+          <div class="main">
+            <div class="mh"><span>Good morning</span><em>Everything's set up and ready.</em></div>
+            <div class="cols">
+              <div class="col"><p class="ch">Marketing</p>
+                <div class="tk"><span>Month of content</span><u>Ready</u></div>
+                <div class="tk"><span>Enquiry replies</span><u>Ready</u></div>
+                <div class="tk"><span>Newsletter draft</span><u class="nx">Next</u></div>
+              </div>
+              <div class="col"><p class="ch">Operations</p>
+                <div class="tk"><span>Call follow-ups</span><u>Ready</u></div>
+                <div class="tk"><span>Proposal drafts</span><u>Ready</u></div>
+                <div class="tk"><span>Team processes</span><u class="nx">Next</u></div>
+              </div>
+            </div>
+            <div class="ask"><span>Turn my call notes into a follow-up for Jo…</span><b>↑</b></div>
+          </div>
         </div></div>
         <div class="base"></div>
       </div>
@@ -263,9 +330,28 @@ footer .logo{color:#F5F3EF}
         <h4>Your tailored plan</h4>
         <ul><li>Next: client follow-ups</li><li>Then: weekly proposal drafts</li><li>Never share: passwords, bank details</li></ul>
       </div>
-      <div class="float f-brain"><span class="lab">Business brain</span>Your offers, your clients and how you like things done. Read every time, so you never explain twice.</div>
       <div class="float f-mail"><div class="dot">H</div><div><b>Your plan is ready</b>Here's what I'd set up next, in order, for your business.</div></div>
     </div>
+  </div>
+</section>
+
+<section class="levels">
+  <div class="wrap">
+    <h2>Wherever you're <span class="og">starting from</span></h2>
+    <p class="sub">It doesn't matter what level you're at. The 90 minutes is built around you and what actually suits your business, not anyone else's. That can include some hands-on training too, so you leave knowing how to use it.</p>
+    <div class="lv">
+      <div><span class="lab">Never really used it</span><h3>We start with the basics</h3><p>I show you how it works as we go, using your own business, so it makes sense straight away.</p></div>
+      <div><span class="lab">Dabbling</span><h3>We make it properly useful</h3><p>We set it up so it knows your business, and turn the odd chat into jobs you can repeat.</p></div>
+      <div><span class="lab">Using it most days</span><h3>We go further</h3><p>We tighten what you've got, connect what's useful, and plan what to build next.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tools">
+  <div class="wrap">
+    <p class="lab">Works with the tools you already use</p>
+    <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg>Claude</li><li><i></i>ChatGPT</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>Gmail</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.316 5.684H24v12.632h-5.684V5.684zM5.684 24h12.632v-5.684H5.684V24zM18.316 5.684V0H1.895A1.894 1.894 0 0 0 0 1.895v16.421h5.684V5.684h12.632zm-7.207 6.25v-.065c.272-.144.5-.349.687-.617s.279-.595.279-.982c0-.379-.099-.72-.3-1.025a2.05 2.05 0 0 0-.832-.714 2.703 2.703 0 0 0-1.197-.257c-.6 0-1.094.156-1.481.467-.386.311-.65.671-.793 1.078l1.085.452c.086-.249.224-.461.413-.633.189-.172.445-.257.767-.257.33 0 .602.088.816.264a.86.86 0 0 1 .322.703c0 .33-.12.589-.36.778-.24.19-.535.284-.886.284h-.567v1.085h.633c.407 0 .748.109 1.02.327.272.218.407.499.407.843 0 .336-.129.614-.387.832s-.565.327-.924.327c-.351 0-.651-.103-.897-.311-.248-.208-.422-.502-.521-.881l-1.096.452c.178.616.505 1.082.977 1.401.472.319.984.478 1.538.477a2.84 2.84 0 0 0 1.293-.291c.382-.193.684-.458.902-.794.218-.336.327-.72.327-1.149 0-.429-.115-.797-.344-1.105a2.067 2.067 0 0 0-.881-.689zm2.093-1.931l.602.913L15 10.045v5.744h1.187V8.446h-.827l-2.158 1.557zM22.105 0h-3.289v5.184H24V1.895A1.894 1.894 0 0 0 22.105 0zm-3.289 23.5l4.684-4.684h-4.684V23.5zM0 22.105C0 23.152.848 24 1.895 24h3.289v-5.184H0v3.289z"/></svg>Google Calendar</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.01 1.485c-2.082 0-3.754.02-3.743.047.01.02 1.708 3.001 3.774 6.62l3.76 6.574h3.76c2.081 0 3.753-.02 3.742-.047-.005-.02-1.708-3.001-3.775-6.62l-3.76-6.574zm-4.76 1.73a789.828 789.861 0 0 0-3.63 6.319L0 15.868l1.89 3.298 1.885 3.297 3.62-6.335 3.618-6.33-1.88-3.287C8.1 4.704 7.255 3.22 7.25 3.214zm2.259 12.653-.203.348c-.114.198-.96 1.672-1.88 3.287a423.93 423.948 0 0 1-1.698 2.97c-.01.026 3.24.042 7.222.042h7.244l1.796-3.157c.992-1.734 1.85-3.23 1.906-3.323l.104-.167h-7.249z"/></svg>Google Drive</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.459 4.208c.746.606 1.026.56 2.428.466l13.215-.793c.28 0 .047-.28-.046-.326L17.86 1.968c-.42-.326-.981-.7-2.055-.607L3.01 2.295c-.466.046-.56.28-.374.466zm.793 3.08v13.904c0 .747.373 1.027 1.214.98l14.523-.84c.841-.046.935-.56.935-1.167V6.354c0-.606-.233-.933-.748-.887l-15.177.887c-.56.047-.747.327-.747.933zm14.337.745c.093.42 0 .84-.42.888l-.7.14v10.264c-.608.327-1.168.514-1.635.514-.748 0-.935-.234-1.495-.933l-4.577-7.186v6.952L12.21 19s0 .84-1.168.84l-3.222.186c-.093-.186 0-.653.327-.746l.84-.233V9.854L7.822 9.76c-.094-.42.14-1.026.793-1.073l3.456-.233 4.764 7.279v-6.44l-1.215-.139c-.093-.514.28-.887.747-.933zM1.936 1.035l13.31-.98c1.634-.14 2.055-.047 3.082.7l4.249 2.986c.7.513.934.653.934 1.213v16.378c0 1.026-.373 1.634-1.68 1.726l-15.458.934c-.98.047-1.448-.093-1.962-.747l-3.129-4.06c-.56-.747-.793-1.306-.793-1.96V2.667c0-.839.374-1.54 1.447-1.632z"/></svg>Notion</li><li class="more">&amp; more</li></ul>
+    <p class="tnote">We look at what you've already got connected, and what's actually useful for your business.</p>
   </div>
 </section>
 
@@ -283,9 +369,11 @@ footer .logo{color:#F5F3EF}
       <ul>
         <li><b>A short form before we meet</b>, so I can plan the session around what will help you most</li>
         <li><b>A 90-minute one-to-one session</b> on a screen-share, focused on marketing or operations</li>
+        <li><b>Training where it helps</b>: shown how to use it as we go, at whatever level you're at</li>
         <li><b>A business brain</b> set up in your own Claude or ChatGPT, so it knows your offers and clients</li>
         <li><b>Your voice</b>: your AI set up to draft the way you speak</li>
         <li><b>Ground rules</b>: what your AI should never do, and what never to share with it</li>
+        <li><b>A look at what's connected</b>: your email, calendar and files, what your AI can already reach, and what's actually useful for your business</li>
         <li><b>Your first jobs, working</b>: real tasks from your week, done together before we finish</li>
         <li><b>A tailored plan afterwards</b>: what to set up next, in what order, for your business</li>
         <li><b>No logins shared</b>: everything is set up in your own account while I guide you</li>
@@ -537,11 +625,14 @@ footer .logo{color:#F5F3EF}
       <details><summary>What do you mean by a business operating system?</summary><div>Your AI set up so it already knows how your business works: your offers, your clients, your voice and your rules. AI Setup gives you the foundations of that, and your tailored plan shows you how to build on them.</div></details>
       <details><summary>What will we focus on?</summary><div>Whatever you need most, usually marketing or operations. Your form tells me where AI would help you most, and I plan the session around it. Some examples:<ul><li>Turn call notes into a client summary, follow-up email and task list</li><li>Draft a proposal or quote from a short brief, using your past work</li><li>Reply to enquiries in your voice, with your prices and next steps</li><li>Plan and draft a month of content that sounds like you</li></ul></div></details>
       <details><summary>What's in the tailored plan?</summary><div>What to set up next, in what order, written for your business and the tool you use. It comes after the session, so you know exactly where to go from here.</div></details>
+      <details><summary>Will you connect my email and other apps?</summary><div>We look at what you've already got connected to your AI, like email, calendar or files, and talk through what's actually useful for your business. Anything you connect, you do yourself in your own account, and the next steps go in your tailored plan.</div></details>
+      <details><summary>What if I've barely used AI, or I already use it a lot?</summary><div>Either is fine. The session is tailored to you and your business, not to a set script, so we start where you are. If you're new, part of the 90 minutes is training: I show you how it works as we set it up. If you already use it daily, we spend the time going further.</div></details>
       <details><summary>Do I need to be techy?</summary><div>Not at all. If you can open ChatGPT or Claude, you can do this. We do it together on a screen-share and I talk you through every click.</div></details>
       <details><summary>Which tool will we use?</summary><div>Whichever you already use, Claude or ChatGPT. One tool, set up properly, rather than a new subscription.</div></details>
       <details><summary>Will you need my passwords?</summary><div>No, never. You set everything up in your own account while I guide you.</div></details>
       <details><summary>How do I pay?</summary><div>We have a quick call first. If it's a fit, I send you a payment link afterwards. No checkout, no pressure.</div></details>
     </div>
+    <p class="mock-note">Tool names and logos belong to their owners and are shown only to say which tools this works with.</p>
   </div>
 </section>
 
