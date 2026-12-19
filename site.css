@@ -305,3 +305,22 @@ select option{background:#2b211d;color:#e9e5dd}
 .insta-tile img{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);object-fit:contain}
 .insta-tile:hover{transform:translateY(-3px)}
 @media(max-width:700px){.insta-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* green accent (16 Dec 2026): used sparingly */
+:root{--green:#D3EB9C}
+.fbar{position:fixed;inset:0 0 auto;z-index:21;height:40px;display:flex;align-items:center;justify-content:center;gap:14px;background:var(--green);color:var(--esp);font-size:14px;padding:0 16px;text-align:center}
+.fbar a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.fbar ~ .nav{top:40px}
+.fbar ~ .hero{padding-top:150px}
+@media(max-width:600px){.fbar{font-size:12.5px;gap:8px}.fbar span{display:none}}
+.card.first .tag{background:var(--green);border-color:var(--green);color:var(--esp)}
+.card.first{border-color:color-mix(in srgb,var(--green) 55%,transparent)}
+.card.first .more{color:var(--green)}
+.links a.new::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-left:7px;vertical-align:2px;box-shadow:0 0 10px var(--green)}
+
+/* homepage photo: soft rounded rectangle, no effects (Hannah, 16 Dec 2026) */
+.portrait{aspect-ratio:4/5;width:min(100%,400px)}
+.arch{border-radius:28px;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.arch::after{box-shadow:inset 0 0 0 1px rgba(233,229,221,.14)}
+.arch img{object-position:30% 18%}
+@media(max-width:900px){.portrait{width:min(74%,300px)}}
