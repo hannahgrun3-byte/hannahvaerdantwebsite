@@ -43,19 +43,6 @@ if(cv&&!reduce){const ctx=cv.getContext('2d');let W,H,pts=[],fixed=[];
     requestAnimationFrame(tick)};tick()}
 }
 
-{
-const F=document.getElementById('f');
-if(F){const CAL='https://calendly.com/hello-hannahverdant-call/discovery-call',E=document.getElementById('calendly-embed'),FB=document.getElementById('fallback');let loaded=false;
-  const open=a=>{if(loaded){E.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});return}loaded=true;E.classList.add('open');FB.hidden=false;
-    const s=document.createElement('script');s.src='https://assets.calendly.com/assets/external/widget.js';s.async=true;
-    s.onload=()=>{if(!window.Calendly)return;let u=CAL+'?hide_gdpr_banner=1';if(a)u+=Object.keys(a).map(k=>'&'+k+'='+encodeURIComponent(a[k])).join('');
-      window.Calendly.initInlineWidget({url:u,parentElement:E,prefill:{customAnswers:a||{}}});E.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})};
-    s.onerror=()=>{FB.hidden=false};document.body.appendChild(s)};
-  F.addEventListener('submit',e=>{e.preventDefault();if(!F.reportValidity())return;
-    open({a1:F.q1.value,a2:F.q2.value.slice(0,200),a3:F.q3.value,a4:[...F.querySelectorAll('input[name="help"]:checked')].map(c=>c.value).join('; '),a5:F.q5.value.slice(0,800)})});
-  document.getElementById('skip').addEventListener('click',e=>{e.preventDefault();open(null)});
-}}
-
 // Live Instagram tiles. Same Behold feed as the current live site; if it is empty or unreachable the brand tiles stay.
 (function(){
   var grid = document.getElementById('instaGrid'); if (!grid) return;
